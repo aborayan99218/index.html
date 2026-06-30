@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لعبة الألغاز</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#202124;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+.box{
+    background:#333;
+    padding:20px;
+    border-radius:15px;
+    max-width:500px;
+    margin:auto;
+}
+input{
+    width:80%;
+    padding:10px;
+    font-size:18px;
+}
+button{
+    padding:10px 20px;
+    font-size:18px;
+    margin-top:10px;
+    cursor:pointer;
+}
+#msg{
+    margin-top:20px;
+    font-size:22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>🧩 لعبة الألغاز</h1>
+
+<h2 id="question">ما هو الشيء الذي له أسنان ولا يعض؟</h2>
+
+<input id="answer" placeholder="اكتب الإجابة">
+
+<br><br>
+
+<button onclick="check()">تحقق</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+function check(){
+    let ans = document.getElementById("answer").value.trim();
+
+    if(ans === "المشط"){
+        document.getElementById("msg").innerHTML="✅ أحسنت! الإجابة صحيحة.";
+    }else{
+        document.getElementById("msg").innerHTML="❌ إجابة خاطئة، حاول مرة أخرى.";
+    }
+}
+</script>
+
+</body>
+</html>
